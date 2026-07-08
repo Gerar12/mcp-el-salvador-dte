@@ -1,0 +1,52 @@
+{
+  "name": "mcp-el-salvador-dte",
+  "version": "0.1.0",
+  "description": "Model Context Protocol (MCP) server with El Salvador electronic invoicing (DTE) and fiscal helpers: IVA calculation, official DTE document types, and DUI / NIT validation.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Gerar Arévalo <me@gcoder.dev>",
+  "homepage": "https://github.com/Gerar12/mcp-el-salvador-dte#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gerar12/mcp-el-salvador-dte.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Gerar12/mcp-el-salvador-dte/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "el-salvador",
+    "dte",
+    "factura-electronica",
+    "iva",
+    "dui",
+    "nit",
+    "invoicing",
+    "fiscal"
+  ],
+  "bin": {
+    "mcp-el-salvador-dte": "build/index.js"
+  },
+  "files": [
+    "build",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.0",
+    "typescript": "^6.0.3"
+  }
+}
